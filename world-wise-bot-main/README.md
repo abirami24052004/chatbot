@@ -20,7 +20,7 @@ An AI-powered chatbot that helps students access comprehensive information about
 - Shadcn UI components
 - React Router for navigation
 
-### Backend (Lovable Cloud/Supabase)
+### Backend (Supabase)
 - PostgreSQL database with pgvector extension
 - Row Level Security (RLS) policies
 - Edge Functions for serverless logic
@@ -98,7 +98,7 @@ The app can be deployed via Lovable's built-in deployment:
 
 ## Environment Variables
 
-All required environment variables are automatically configured by Lovable Cloud:
+All required environment variables are automatically configured:
 - `VITE_SUPABASE_URL`
 - `VITE_SUPABASE_PUBLISHABLE_KEY`
 - `LOVABLE_API_KEY` (for edge functions)

@@ -1,0 +1,7 @@
+project_id = "tgnhmvkszvmjaxjiqymq"
+
+[functions.chat-rag]
+verify_jwt = true
+
+[functions.ingest-documents]
+verify_jwt = false
